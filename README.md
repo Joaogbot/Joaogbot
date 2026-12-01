@@ -8,17 +8,11 @@ Data analyst with extensive experience in the financial market. **Information Sy
 
 **Linguagens e consulta | Languages and querying**
 
-![Python, R, JavaScript](https://skillicons.dev/icons?i=py,r,js)
-
-SQL · VBA · DAX · Power Query · Google Apps Script
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge) ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white) ![VBA](https://img.shields.io/badge/VBA-5C2D91?style=for-the-badge) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=for-the-badge) ![Power Query](https://img.shields.io/badge/POWER_QUERY-217346?style=for-the-badge) ![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![Google Apps Script](https://img.shields.io/badge/GOOGLE_APPS_SCRIPT-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white)
 
 **BI e visualização | BI and visualization:** Power BI · Tableau · Looker Studio · Excel avançado (Advanced Excel)
 
-**Bancos de dados e engenharia de dados | Databases and data engineering**
-
-![PostgreSQL, MySQL, SQLite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
-
-SQL Server · BigQuery · ETL e ELT (ETL and ELT) · APIs · Airflow · dbt
+**Bancos de dados e engenharia de dados | Databases and data engineering:** PostgreSQL · MySQL · SQL Server · SQLite · BigQuery · ETL e ELT (ETL and ELT) · APIs · Airflow · dbt
 
 ## Estatística e métodos | Statistics and methods
 
