@@ -6,13 +6,19 @@ Data analyst with extensive experience in the financial market. **Information Sy
 
 ## Tecnologias | Technologies
 
-**Linguagens e consulta | Languages and querying:** SQL · Python · R · VBA · DAX · Power Query · JavaScript · Google Apps Script
+**Linguagens e consulta | Languages and querying**
+
+![Python, R, JavaScript](https://skillicons.dev/icons?i=py,r,js)
+
+SQL · VBA · DAX · Power Query · Google Apps Script
 
 **BI e visualização | BI and visualization:** Power BI · Tableau · Looker Studio · Excel avançado (Advanced Excel)
 
-**Bancos de dados e engenharia de dados | Databases and data engineering:** PostgreSQL · MySQL · SQL Server · SQLite · BigQuery · ETL e ELT (ETL and ELT) · APIs · Airflow · dbt
+**Bancos de dados e engenharia de dados | Databases and data engineering**
 
-**Ferramentas | Tools:** Git · GitHub · Google Sheets
+![PostgreSQL, MySQL, SQLite](https://skillicons.dev/icons?i=postgres,mysql,sqlite)
+
+SQL Server · BigQuery · ETL e ELT (ETL and ELT) · APIs · Airflow · dbt
 
 ## Estatística e métodos | Statistics and methods
 
@@ -26,6 +32,8 @@ Análise financeira, quantitativa e de risco · Automação e ETL · Business In
 
 Financial, quantitative and risk analysis · Automation and ETL · Business Intelligence · Data Science and Machine Learning
 
+---
+
 ## Contato | Contact
 
-[LinkedIn](https://www.linkedin.com/in/assessorjoaobotelho)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/assessorjoaobotelho) [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:joaogabrielbot@gmail.com)
